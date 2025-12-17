@@ -2,8 +2,8 @@
 
 This repository implements **multimodal sentiment classification** with three-class outputs (**negative / neutral / positive**):
 - **Text-only**: sentiment classification from text
-- **Image-only**: sentiment classification from images (CNN or ResNet18)
-- **Multimodal**: fuse text + image features (early / late / attention fusion) + ablations and comparison scripts
+- **Image-only**: sentiment classification from images
+- **Multimodal**: fuse text + image features + ablations and comparison scripts
 
 > Note: `data/` and `data/models/` are typically not committed (see `.gitignore`). You need to prepare or generate the required datasets/models locally.
 
