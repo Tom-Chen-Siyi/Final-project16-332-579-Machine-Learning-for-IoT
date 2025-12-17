@@ -1,0 +1,15 @@
+[TEST] MULTI_att_lr3e-3_wd1e-3 -> /home/siyi/multimodal-sentiment-analysis/data/models/MULTI_att_lr3e-3_wd1e-3.pth
+[ATTENTION] Acc: 0.8863
+
+[ATTENTION] classification_report:
+              precision    recall  f1-score   support
+
+    negative       0.87      0.87      0.87     17000
+     neutral       0.89      0.87      0.88     17000
+    positive       0.91      0.92      0.91     17000
+
+    accuracy                           0.89     51000
+   macro avg       0.89      0.89      0.89     51000
+weighted avg       0.89      0.89      0.89     51000
+
+
